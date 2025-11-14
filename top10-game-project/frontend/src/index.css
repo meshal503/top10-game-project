@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F5F5DC;
+  --accent: #FF4E04;
+  --primary: #4C8EFE;
+}
+* { font-family: "Tajawal", system-ui, -apple-system, Segoe UI, Roboto, Arial, "Segoe UI Emoji"; }
+body { background: var(--bg); color: var(--accent); }
+button { cursor: pointer; }
